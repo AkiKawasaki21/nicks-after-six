@@ -1,0 +1,273 @@
+{
+  "title": "Nick’s After Six",
+  "truck": "Nicks-Striped-NYC.jpg",
+  "status": "Menu concept. Names and fillings are working suggestions.",
+  "items": [
+    {
+      "number": 1,
+      "name": "The Jalen Brunson Special",
+      "title": [
+        "The Jalen",
+        "Brunson Special"
+      ],
+      "subtitle": "",
+      "chapter": "Game night",
+      "anchor": "game-night",
+      "image": "art/01-brunson.jpg",
+      "alt": "A hot-honey cutlet hero breaks across a blue basketball court, sending honey flying.",
+      "description": "Crispy chicken cutlets, hot honey, pickles and shredded lettuce on a sesame hero.",
+      "slogans": [
+        "Pick, roll & drizzle!",
+        "Fourth quarter. First bite.",
+        "That crossover comes with pickles.",
+        "Two steps. One hard stop."
+      ],
+      "motion": "An orange arc sweeps across a blue court. A cutlet hero jukes left, then stops on a dime. One bead of hot honey keeps going.",
+      "accent": "#FF752B",
+      "paper": "#A7DDF5"
+    },
+    {
+      "number": 2,
+      "name": "Derrick Rose",
+      "title": [
+        "Derrick Rose"
+      ],
+      "subtitle": "",
+      "chapter": "Game night",
+      "anchor": "game-night",
+      "image": "art/02-rose.jpg",
+      "alt": "Roast beef curls into petals beneath a red rose and pink pickled onions.",
+      "description": "Roast beef, pickled red onion, arugula and horseradish cream on a poppy seed roll.",
+      "slogans": [
+        "Stop and eat the roses.",
+        "A dozen folds. No vase.",
+        "Roses are red. The beef stays pink.",
+        "Let the beef bloom."
+      ],
+      "motion": "Uncurl three thin folds of roast beef like petals on a dark roll. A sliver of pickled onion draws a pink loop around the cut face.",
+      "accent": "#FF6C91",
+      "paper": "#FFB9C2"
+    },
+    {
+      "number": 3,
+      "name": "Derek Jeter",
+      "title": [
+        "Derek Jeter"
+      ],
+      "subtitle": "",
+      "chapter": "Game night",
+      "anchor": "game-night",
+      "image": "art/03-jeter.jpg",
+      "alt": "Two triangular halves of a turkey club part like pinstriped curtains for a baseball.",
+      "description": "A triple-decker turkey club with crisp bacon, lettuce, tomato and mayo on toast.",
+      "slogans": [
+        "A triple on toast!",
+        "Pinstripes. Extra bacon.",
+        "Bottom of the ninth. Top of the club.",
+        "Right down the line."
+      ],
+      "motion": "Pull the last pink loop straight into a navy pinstripe. White deli paper slips off a turkey club and the two triangles part on a clean diagonal.",
+      "accent": "#8CD4FF",
+      "paper": "#C6E6F9"
+    },
+    {
+      "number": 4,
+      "name": "Big Don",
+      "title": [
+        "Big Don"
+      ],
+      "subtitle": "",
+      "chapter": "House favorites",
+      "anchor": "house-favorites",
+      "image": "art/04-big-don.jpg",
+      "alt": "A gold crown hovers over a heavily stacked Italian hero with provolone.",
+      "description": "Capicola, salami, mortadella, provolone, lettuce, red peppers and pepperoncini on a sesame hero.",
+      "slogans": [
+        "Kiss the ring. Pass the peppers.",
+        "The roll that runs the block.",
+        "All rise for provolone!",
+        "Make room for the Don."
+      ],
+      "motion": "An Italian hero lands low and heavy. A brass line bows under the weight. The provolone hangs over the edge like the brim of a hat.",
+      "accent": "#FFCE45",
+      "paper": "#FFD88E"
+    },
+    {
+      "number": 5,
+      "name": "Grilled Cheese the Aki Way",
+      "title": [
+        "Grilled Cheese",
+        "the Aki Way"
+      ],
+      "subtitle": "",
+      "chapter": "House favorites",
+      "anchor": "house-favorites",
+      "image": "art/05-aki.jpg",
+      "alt": "Two triangles of grilled sourdough pull long strings of cheese into a musical sunburst.",
+      "description": "Cheddar and white cheese melted between two buttered slices of griddled sourdough.",
+      "slogans": [
+        "Grilled in the key of cheese.",
+        "Drop the bass. Pull the cheese.",
+        "Sharp cheddar. Smooth groove.",
+        "Hold that note."
+      ],
+      "motion": "Tilt griddled sourdough toward the light. The halves part slowly. One golden thread stretches, thins, then snaps on the beat.",
+      "accent": "#FFCD1D",
+      "paper": "#FFE481"
+    },
+    {
+      "number": 6,
+      "name": "Mommas House",
+      "title": [
+        "Mommas House"
+      ],
+      "subtitle": "",
+      "chapter": "House favorites",
+      "anchor": "house-favorites",
+      "image": "art/06-mommas.jpg",
+      "alt": "Steam curls into a heart above a meatball hero on a red checkered table.",
+      "description": "Meatballs, Sunday sauce, melted mozzarella and fresh basil on a toasted Italian roll.",
+      "slogans": [
+        "You ate? Good. Eat again.",
+        "Sunday sauce on a Tuesday.",
+        "I packed you another one.",
+        "Save the heel for the sauce."
+      ],
+      "motion": "Morning light moves across a tomato-red checked cloth. Nestle a meatball sub into a paper boat. Let one drop of Sunday sauce stain the fold.",
+      "accent": "#FF7953",
+      "paper": "#FFCB99"
+    },
+    {
+      "number": 7,
+      "name": "Pastrami",
+      "title": [
+        "Pastrami"
+      ],
+      "subtitle": "",
+      "chapter": "Counter classics",
+      "anchor": "counter-classics",
+      "image": "art/07-pastrami.jpg",
+      "alt": "A tall stack of pastrami on rye rises above a purple New York skyline beside a pickle spear.",
+      "description": "Pepper-crusted pastrami piled on caraway rye with yellow mustard and a half-sour on the side.",
+      "slogans": [
+        "A New York rye-rise!",
+        "How’s the view up there?",
+        "Next stop, the pickle.",
+        "Pile it past the skyline."
+      ],
+      "motion": "Stack pepper-edged ribbons on rye against a plum sky. Echo the truck’s gold stripe with a crooked line of mustard.",
+      "accent": "#FFD143",
+      "paper": "#D4B5EC"
+    },
+    {
+      "number": 8,
+      "name": "Philly Cheese",
+      "title": [
+        "Philly Cheese"
+      ],
+      "subtitle": "",
+      "chapter": "Counter classics",
+      "anchor": "counter-classics",
+      "image": "art/08-philly.jpg",
+      "alt": "A cheesesteak sizzles under two crossed spatulas with teal and yellow speed lines.",
+      "description": "Chopped ribeye, griddled onions and molten cheese tucked into a soft Italian roll.",
+      "slogans": [
+        "Ribeye on the remix!",
+        "Two blades. One groove.",
+        "The beat drops on the flat top.",
+        "Clack, clack, sizzle."
+      ],
+      "motion": "Flash two narrow bars of steel across the griddle in quick succession. On the second flash, turn the roll to reveal the melted cheese inside.",
+      "accent": "#4DE6CD",
+      "paper": "#8BE3DE"
+    },
+    {
+      "number": 9,
+      "name": "Sloppy Joe",
+      "title": [
+        "Sloppy Joe"
+      ],
+      "subtitle": "",
+      "chapter": "Counter classics",
+      "anchor": "counter-classics",
+      "image": "art/09-sloppy-joe.jpg",
+      "alt": "A round bun overflows with saucy ground beef onto bright blue sandwich paper.",
+      "description": "Ground beef and diced onions in a rich tomato sauce, barely contained by a soft potato bun.",
+      "slogans": [
+        "The bun tried its best.",
+        "Wear the dark shirt.",
+        "Send napkins. Keep ’em coming.",
+        "The paper gets the last bite."
+      ],
+      "motion": "Set a soft bun on sky-blue wax paper. The crown settles, a little filling escapes, and a single red dot lands just outside the shadow.",
+      "accent": "#FF784F",
+      "paper": "#9EE2F7"
+    },
+    {
+      "number": 10,
+      "name": "Muffuletta · The Sopranos Special",
+      "title": [
+        "Muffuletta"
+      ],
+      "subtitle": "The Sopranos Special",
+      "chapter": "One last round",
+      "anchor": "one-last-round",
+      "image": "art/10-muffuletta.jpg",
+      "alt": "A wedge of muffuletta reveals olive salad and layers of cold cuts under dramatic shadows.",
+      "description": "Mortadella, salami, ham, provolone and chopped olive salad layered in a round sesame loaf.",
+      "slogans": [
+        "You saw nothin’.",
+        "We never had this lunch.",
+        "Keep the olives in the family.",
+        "Sunday, cut in quarters."
+      ],
+      "motion": "Look down on a sesame loaf in a pool of light. Slide one wedge out to show the cold cuts and a seam of chopped olives.",
+      "accent": "#FFCD4C",
+      "paper": "#C4DC97"
+    },
+    {
+      "number": 11,
+      "name": "The Asian Way · Ginger & Scallion",
+      "title": [
+        "Ginger & Scallion"
+      ],
+      "subtitle": "The Asian Way",
+      "chapter": "One last round",
+      "anchor": "one-last-round",
+      "image": "art/11-ginger-scallion.jpg",
+      "alt": "Scallion rings orbit a crisp ginger chicken cutlet on a jade burst.",
+      "description": "Crispy chicken, ginger glaze, shredded cabbage, toasted sesame and a shower of scallions.",
+      "slogans": [
+        "Scallions in orbit!",
+        "Green light for ginger.",
+        "That crunch has a nice ring to it.",
+        "A bright little kick."
+      ],
+      "motion": "Brush the cutlet with ginger glaze. Scatter fine scallion rings over the crust. Keep the same angle so the change reads at once.",
+      "accent": "#A6F167",
+      "paper": "#A2E6AF"
+    },
+    {
+      "number": 12,
+      "name": "The Cajun Way",
+      "title": [
+        "The Cajun Way"
+      ],
+      "subtitle": "",
+      "chapter": "One last round",
+      "anchor": "one-last-round",
+      "image": "art/12-cajun.jpg",
+      "alt": "A blackened chicken sandwich leaps from a hot skillet against a cayenne-red sky.",
+      "description": "Blackened chicken, crunchy cabbage, pickles and a ribbon of spicy remoulade on a split roll.",
+      "slogans": [
+        "Blackened with a backbeat.",
+        "Let that skillet sing!",
+        "The encore comes with heat.",
+        "Turn up the skillet."
+      ],
+      "motion": "Roll the same cutlet a few degrees into copper light. Catch the blackened crust along its edge and let the last flecks of paprika settle.",
+      "accent": "#FF922B",
+      "paper": "#FFBC8D"
+    }
+  ]
+}

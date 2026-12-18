@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#43121c"><title>Nick’s After Six • New York Sandwiches</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23661723'/%3E%3Cpath fill='%23FFDC80' d='M16 1Q16 16 31 16Q16 16 16 31Q16 16 1 16Q16 16 16 1'/%3E%3C/svg%3E">
+<style>/* FONTS */
+/* STYLE */</style></head>
+<body>
+<svg class="defs" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><defs>
+<symbol id="arrow" viewBox="0 0 24 24"><path d="M3 12h17M13 5l7 7-7 7"/></symbol>
+<symbol id="star" viewBox="0 0 48 48"><path d="M24 0C26 19 29 22 48 24C29 26 26 29 24 48C22 29 19 26 0 24C19 22 22 19 24 0Z" fill="currentColor" stroke="none"/></symbol>
+<symbol id="repeat" viewBox="0 0 24 24"><path d="M4 10a8.4 8.4 0 1 1 1 7M4 4v6h6"/></symbol>
+<symbol id="x" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19"/></symbol>
+</defs></svg>
+<header class="mast">
+  <a class="brand" href="#truck" aria-label="Nick’s Sandwiches, back to the truck"><span>Nick’s</span><small>Sandwiches</small></a>
+  <div class="tools">
+    <button class="round" id="replay" title="Replay the arrival" aria-label="Replay truck entrance"><svg><use href="#repeat"/></svg></button>
+    <button id="open" aria-label="Open full sandwich menu" aria-haspopup="dialog"><svg viewBox="0 0 24 24"><path d="M2 6h20M2 12h20M2 18h20"/></svg> Menu</button>
+  </div>
+</header>
+<main id="ride">
+  <section class="stage" id="truck">
+    <img id="block" alt="">
+    <canvas id="world" role="img" aria-label="A three-dimensional cherry-red sandwich truck with cream, orange and gold stripes on a New York street."></canvas>
+    <div class="shade"></div>
+    <div id="intro">
+      <h1><span>New York</span> <em>on a roll!</em></h1>
+    </div>
+    <button id="start"><span>Scroll for sandwiches</span><svg><use href="#arrow"/></svg></button>
+    <div id="card" hidden>
+      <button id="art" aria-label="Enlarge the sandwich art"><svg viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="M15 15l6 6M7 10h6M10 7v6"/></svg></button>
+      <div class="copy">
+        <div class="line"><span></span></div>
+        <h2></h2>
+        <p></p>
+        <button id="quip" title="Try another slogan" aria-description="Show the next slogan">
+          <svg class="speech" aria-hidden="true" viewBox="0 0 360 106" preserveAspectRatio="none">
+            <path d="M185 3C297 1 356 11 356 45S289 88 182 88Q119 88 94 82Q60 100 3 102Q37 88 48 77Q4 70 4 46C4 10 81 3 185 3Z" fill="#fffdf4" stroke="#171016" stroke-width="5" stroke-linejoin="round"/>
+          </svg>
+          <span aria-live="polite"></span><svg class="cycle"><use href="#repeat"/></svg>
+        </button>
+      </div>
+    </div>
+    <nav class="foot" aria-label="Sandwich navigation" hidden>
+      <button id="prev" class="round" aria-label="Previous sandwich"><svg><use href="#arrow"/></svg></button>
+      <div class="count"><span id="num"></span><div id="progress"></div><span>12</span></div>
+      <button id="next" class="round" aria-label="Next sandwich"><svg><use href="#arrow"/></svg></button>
+    </nav>
+    <span class="sr" id="announce" aria-live="polite"></span>
+  </section>
+</main>
+<dialog id="list" aria-labelledby="list-heading">
+ <div class="listbar"><h2 id="list-heading">The menu</h2><button class="round" id="dismiss" aria-label="Close menu"><svg><use href="#x"/></svg></button></div>
+ <div id="items"></div>
+ <div class="prefs"><label><input type="checkbox" id="motion"> Reduce motion</label><button id="home">Back to the truck ↑</button></div>
+</dialog>
+<dialog id="detail" aria-labelledby="dish-heading">
+  <div class="listbar"><h2 id="dish-heading"></h2><button id="close" aria-label="Close illustration" class="round"><svg><use href="#x"/></svg></button></div>
+  <img id="full" alt="">
+  <div class="detailfoot"><button id="back"><svg><use href="#arrow"/></svg> Previous</button><span></span><button id="forward">Next <svg><use href="#arrow"/></svg></button></div>
+</dialog>
+<noscript>Enable JavaScript to play the 3D menu.</noscript>
+<!-- ASSETS -->
+<script>/* APP */</script>
+<!-- NOTICES -->
+</body></html>

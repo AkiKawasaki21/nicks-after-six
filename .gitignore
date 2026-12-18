@@ -1,0 +1,10 @@
+node_modules/
+.DS_Store
+test-output/
+*.zip
+*.mp4
+*.glb
+Higgsfield/
+Pop-Menu/
+output/
+.claude/
